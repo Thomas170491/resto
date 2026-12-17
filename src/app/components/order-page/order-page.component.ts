@@ -1,4 +1,4 @@
-import { Component} from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ApiService } from '../../services/api/apiservice.service';
 import { AsyncPipe, CurrencyPipe } from '@angular/common';
 import { FilterByCategoryPipe } from '../../Pipes/FilterBycategory/filter-by-category.pipe';
@@ -47,6 +47,7 @@ const UIElements = [
     selector: 'app-order-page',
     imports: [...UIElements, ...PIPES, MenuCategoriesComponent],
     templateUrl: './order-page.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './order-page.component.scss'
 })
 export class OrderPageComponent {
