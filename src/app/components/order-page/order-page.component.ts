@@ -1,6 +1,6 @@
-import { Component} from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ApiService } from '../../services/api/apiservice.service';
-import { AsyncPipe, CurrencyPipe, NgFor, NgIf } from '@angular/common';
+import { AsyncPipe, CurrencyPipe } from '@angular/common';
 import { FilterByCategoryPipe } from '../../Pipes/FilterBycategory/filter-by-category.pipe';
 import { FormArray, FormControl, FormGroup, Validators } from '@angular/forms';
 import { MenuCategoriesComponent } from '../menu/menu.component';
@@ -44,11 +44,11 @@ const UIElements = [
   ]
 
 @Component({
-  selector: 'app-order-page',
-  standalone: true,
-  imports: [...UIElements,...PIPES,NgFor, NgIf, MenuCategoriesComponent],
-  templateUrl: './order-page.component.html',
-  styleUrl: './order-page.component.scss'
+    selector: 'app-order-page',
+    imports: [...UIElements, ...PIPES, MenuCategoriesComponent],
+    templateUrl: './order-page.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './order-page.component.scss'
 })
 export class OrderPageComponent {
   title = 'resto'
