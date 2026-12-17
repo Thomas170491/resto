@@ -44,11 +44,10 @@ const UIElements = [
   ]
 
 @Component({
-  selector: 'app-order-page',
-  standalone: true,
-  imports: [...UIElements,...PIPES,NgFor, NgIf, MenuCategoriesComponent],
-  templateUrl: './order-page.component.html',
-  styleUrl: './order-page.component.scss'
+    selector: 'app-order-page',
+    imports: [...UIElements, ...PIPES, NgFor, NgIf, MenuCategoriesComponent],
+    templateUrl: './order-page.component.html',
+    styleUrl: './order-page.component.scss'
 })
 export class OrderPageComponent {
   title = 'resto'

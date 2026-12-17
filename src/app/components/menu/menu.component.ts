@@ -4,11 +4,10 @@ import { NgFor, UpperCasePipe } from '@angular/common';
 import { IonItem, IonLabel, IonList } from '@ionic/angular/standalone';
 
 @Component({
-  selector: 'app-menu-categories',
-  standalone: true,
-  imports: [UpperCasePipe, NgFor,IonList,IonItem,IonLabel],
-  templateUrl: './menu.component.html',
-  styleUrl: './menu.component.scss'
+    selector: 'app-menu-categories',
+    imports: [UpperCasePipe, NgFor, IonList, IonItem, IonLabel],
+    templateUrl: './menu.component.html',
+    styleUrl: './menu.component.scss'
 })
 export class MenuCategoriesComponent {
   @Input() categories!: RestoCategorie[];

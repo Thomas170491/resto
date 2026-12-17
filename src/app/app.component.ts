@@ -4,12 +4,11 @@ import { OrderPageComponent } from './components/order-page/order-page.component
 import { IonRouterOutlet } from '@ionic/angular/standalone';
 
 @Component({
-  selector: 'app-root',
-  standalone: true,
-  imports: [RouterOutlet, OrderPageComponent,IonRouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.scss',
-  schemas: [CUSTOM_ELEMENTS_SCHEMA]
+    selector: 'app-root',
+    imports: [RouterOutlet, OrderPageComponent, IonRouterOutlet],
+    templateUrl: './app.component.html',
+    styleUrl: './app.component.scss',
+    schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })
 export class AppComponent {
 
